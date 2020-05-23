@@ -2,7 +2,7 @@
 In a “Prognostic Health Management System for Electrified Transport”, a current sensor is needed to allow irregularities to be detected. By reading the current sensor output with an oscilloscope, the data can be manually analyzed. Although this analysis technique is effective, it is time consuming and could be automated.
 
 ### Project Description
-To automate this process, the system featured below will be designed, constructed, and tested.
+To remove the need for an oscilloscope and manyal analysis, the system featured below will be designed, constructed, and tested.
 ![](https://github.com/Lucy-Rukstales/Data_Logging_Su20/blob/master/Overview_Img.JPG)
 
 In this system, an analog signal will be generated to mimic the capacitor outputs of a test device. Multiple methods to simulate this analog signal have been considered. The first is to record and play an audio signal using the FPGA’s built in Wolfram Audio Chip, however we’re not sure if this would test the ADC IC or just our ability to store and read data. The second is to simulate an analog signal using SignalTap.
