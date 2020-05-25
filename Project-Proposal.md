@@ -15,6 +15,7 @@ For the purposes of designing and testing this prototype at home, without lab ac
 3. Offline Computations - What exactly do the "offline computations" accomplish? Will these be dealt with in Verilog using the data collected from the ADC? If they are dealt with in Verilog, what kind of output should be extracted?
 4. How much data should we be storing/when would we write over the data/shift it out?
 5. Is the data logging system running continuously in a loop?
+6. For testing the data logging system, is it feasible to read out the stored data using the Arduino to then plot it (like we did for the 387 project?). Can you just connect the Arduino the the FPGA GPIO pins?
 
 ### Materials Needed
 * Altera DE2-115 Board
