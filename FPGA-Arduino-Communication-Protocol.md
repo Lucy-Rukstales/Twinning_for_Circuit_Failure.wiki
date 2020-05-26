@@ -9,6 +9,6 @@ We consulted Alejandro Cabrerizo, who has previously worked to establish communi
 6. The Arduino side of the communication is fairly easy with lots of online documentation and external libraries.
 
 Alejandro also provided us with his Github repositories for his previous work establishing UART communication:
-Sending module for UART: https://github.com/alecamaracm/ECE289-AVRinFPGA/blob/master/outputShifter.v
-Application of module to send 6 bytes in a row: https://github.com/alecamaracm/ECE289-AVRinFPGA/blob/master/packetSende.v
-Receiving module: https://github.com/alecamaracm/ECE289-AVRinFPGA/blob/master/UART.v
+1. Sending module for UART: https://github.com/alecamaracm/ECE289-AVRinFPGA/blob/master/outputShifter.v
+2. Application of transmitting module to send 6 bytes in a row: https://github.com/alecamaracm/ECE289-AVRinFPGA/blob/master/packetSende.v
+3. Receiving module: https://github.com/alecamaracm/ECE289-AVRinFPGA/blob/master/UART.v
