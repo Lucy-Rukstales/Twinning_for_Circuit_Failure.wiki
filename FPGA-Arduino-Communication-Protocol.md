@@ -12,3 +12,5 @@ Alejandro also provided us with his Github repositories for his previous work es
 1. Sending module for UART: https://github.com/alecamaracm/ECE289-AVRinFPGA/blob/master/outputShifter.v
 2. Application of transmitting module to send 6 bytes in a row: https://github.com/alecamaracm/ECE289-AVRinFPGA/blob/master/packetSende.v
 3. Receiving module: https://github.com/alecamaracm/ECE289-AVRinFPGA/blob/master/UART.v
+4. Other example of FPGA communication:  https://github.com/alecamaracm/ECE289-AVRinFPGA (UART)
+5. Basic communication with Arduino included in this project:  https://github.com/alecamaracm/Verilog-Game-Engine-PowerPoint-designer-ECE287- (I think we did some kind of very basic communication with an Arduino) (It is just used to send some small packets to the FPGA)
