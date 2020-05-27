@@ -17,3 +17,9 @@ Alejandro also provided us with his Github repositories for his previous work es
 3. Receiving module: https://github.com/alecamaracm/ECE289-AVRinFPGA/blob/master/UART.v
 4. Other example of FPGA communication:  https://github.com/alecamaracm/ECE289-AVRinFPGA (UART)
 5. Basic communication with Arduino included in this project:  https://github.com/alecamaracm/Verilog-Game-Engine-PowerPoint-designer-ECE287- (I think we did some kind of very basic communication with an Arduino) (It is just used to send some small packets to the FPGA)
+
+### Data Transfer Techniques in Digital Communications
+* Parallel Communication: multiple bits of data are transmitted at the same time over a single communication bus
+* Serial Communication: data bits are transmitted one at a time over a communication bus
+  * I2C Protocol
+  * SPI Protocol
