@@ -21,5 +21,11 @@ Alejandro also provided us with his Github repositories for his previous work es
 ### Data Transfer Techniques in Digital Communications
 * Parallel Communication: multiple bits of data are transmitted at the same time over a single communication bus
 * Serial Communication: data bits are transmitted one at a time over a communication bus
-  * I2C Protocol
+  * I2C Protocol:
+    * Synchronous (operates on a clock)
+    * Multiple master devices can be used to control slave devices
   * SPI Protocol
+    * Synchronous (operates on a clock)
+    * Only one master device is used to control slave devices
+    * Requires n+3 signals (n is # of slave devices)
+  * UART Hardware:
