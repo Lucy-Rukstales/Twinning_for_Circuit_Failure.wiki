@@ -19,9 +19,10 @@ Alejandro also provided us with his Github repositories for his previous work es
 5. Basic communication with Arduino included in this project:  https://github.com/alecamaracm/Verilog-Game-Engine-PowerPoint-designer-ECE287- (I think we did some kind of very basic communication with an Arduino) (It is just used to send some small packets to the FPGA)
 
 ### Summary of Data Transfer Techniques in Digital Communications
-Parallel Communication: multiple bits of data are transmitted at the same time over a single communication bus
-Serial Communication: data bits are transmitted one at a time over a communication bus
+* Parallel Communication: multiple bits of data are transmitted at the same time over a single communication bus
+* Serial Communication: data bits are transmitted one at a time over a communication bus
 ![](https://github.com/Lucy-Rukstales/Data_Logging_Su20/blob/master/Serial_Comm_Comparison.JPG)
+
 See Resources:
 * [Serial Communication](https://learn.sparkfun.com/tutorials/serial-communication/all)
 * [Serial Communication Protocols: The Basics](https://www.totalphase.com/blog/2017/08/serial-communication-protocols-the-basics/)
