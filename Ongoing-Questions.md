@@ -1,8 +1,8 @@
 ## (6/23/2020)
 1. The chip on the board we selected has pre-written Arduino/raspberry pi modules--why would we use an FPGA as a middle man if the sampling/ADC control could be done by the microcontroller? The chip on the board's [datasheet](http://ww1.microchip.com/downloads/en/DeviceDoc/21298e.pdf).
-  * We would use both an FPGA and a PI to divide tasks. The FPGA operates the ADC while the PI performs computations and controls the circuit. Theoretically, the PI could do both, but it might run slow. That said, the PI might not be able to work with high-speed ADCs.
+    * We would use both an FPGA and a PI to divide tasks. The FPGA operates the ADC while the PI performs computations and controls the circuit. Theoretically, the PI could do both, but it might run slow. That said, the PI might not be able to work with high-speed ADCs.
 2. Looking at the development board--is it basically plug and play? What’s the benefit in making the system if the point was to write the module that would only have to be slightly adapted for a later system? Would the final system ideally have just a chip on a PCB? Or would it include a development board?
-  * We use a demo board because all the chip wiring and setup is done. All we need to do is plug it in to the FPGA. Chip timing will still need to be dealt with - it's not as easy as just plug and play.
+    * We use a demo board because all the chip wiring and setup is done. All we need to do is plug it in to the FPGA. Chip timing will still need to be dealt with - it's not as easy as just plug and play.
 3. Do we know exactly what "offline computations" Viktoriia was doing? Do we know what she was doing with the results?
-  * We do know what Viktoriia was doing, but her computations are too complex to perform on the PI. So, we'll be using Jack's performance checking technique (genetic algorithms) since it's doable on a PI.
-  * Ultimately, the PI will output the capacitor values.
+    * We do know what Viktoriia was doing, but her computations are too complex to perform on the PI. So, we'll be using Jack's performance checking technique (genetic algorithms) since it's doable on a PI.
+    * Ultimately, the PI will output the capacitor values.
