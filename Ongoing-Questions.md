@@ -1,5 +1,5 @@
 ## (6/26/2020)
-1. 
+1. How much data should we collect from the ADC?
 ## (6/23/2020)
 1. The chip on the board we selected has pre-written Arduino/raspberry pi modules--why would we use an FPGA as a middle man if the sampling/ADC control could be done by the microcontroller? The chip on the board's [datasheet](http://ww1.microchip.com/downloads/en/DeviceDoc/21298e.pdf).
     * We would use both an FPGA and a PI to divide tasks. The FPGA operates the ADC while the PI performs computations and controls the circuit. Theoretically, the PI could do both, but it might run slow. That said, the PI might not be able to work with high-speed ADCs.
