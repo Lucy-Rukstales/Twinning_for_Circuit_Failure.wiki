@@ -1,6 +1,8 @@
 ## (6/26/2020)
 1. The plan is to simply plug the ADC demo board directly into the FPGA's GPIO pins. Voltage-wise, this should be fine. Though, there are four pins on the ADC (P2, P4, P7, and NC) that don't require any interaction. Is it ok to leave them aimlessly plugged in? We don't really see the harm..
+    * This should be fine. (6/26)
 2. How much data should we collect from the ADC? [ADC_Control.v](https://github.com/Lucy-Rukstales/Data_Logging_Su20/blob/master/ADC_Control.v) is currently set to run indefinitely. 
+    * Instead of naming a sampling size, make a module that samples 12 bits. The main module will use this module to easily alter how much data is collected. (6/26)
 ## (6/23/2020)
 1. The chip on the board we selected has pre-written Arduino/raspberry pi modules--why would we use an FPGA as a middle man if the sampling/ADC control could be done by the microcontroller? The chip on the board's [datasheet](http://ww1.microchip.com/downloads/en/DeviceDoc/21298e.pdf).
     * We would use both an FPGA and a PI to divide tasks. The FPGA operates the ADC while the PI performs computations and controls the circuit. Theoretically, the PI could do both, but it might run slow. That said, the PI might not be able to work with high-speed ADCs.
