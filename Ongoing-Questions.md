@@ -1,5 +1,6 @@
 ## (6/30/2020)
 1. In Verilog - do pins need to be defined continuously, or do they keep their old definitions?
+    * Keep their definitions.
 ## (6/26/2020)
 1. The plan is to simply plug the ADC demo board directly into the FPGA's GPIO pins. Voltage-wise, this should be fine. Though, there are four pins on the ADC (P2, P4, P7, and NC) that don't require any interaction. Is it ok to leave them aimlessly plugged in? We don't really see the harm..
     * This should be fine. (6/26)
