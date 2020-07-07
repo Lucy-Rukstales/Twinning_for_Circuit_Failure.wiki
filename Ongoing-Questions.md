@@ -7,6 +7,8 @@ Arduino-FPGA Communication:
 5. How to better/more cleanly define the SCL/SCL counter and tracker in the master Verilog code, how to use shift registers or something else to define shifting the transmit data onto the MOSI line instead of hardcoding it.
 6. Currently it works when the SCL clock line only toggles when the Arduino should be reading the data--is there a way to have the SCL clock always toggling and the Arduino just ignores it? Or is it still best to have the master changing the clock from active to idle?
 
+Slave code reading 2 bytes to get 12 bits: read each byte into separate registers, parse them together later
+
 ADC-FPGA System:
 1.
 ## (6/30/2020)
