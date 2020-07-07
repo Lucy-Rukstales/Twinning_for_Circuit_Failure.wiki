@@ -5,6 +5,7 @@ Arduino-FPGA Communication:
 3. In the Arduino code we found online, it seems as though it can only read in a max of 8-bits. Since we need to read in 12-bits, should we continue working with the Arduino code we found online, or should we write a new one from scratch?
 4. It seems like the Arduino built-in SPI protocol reads in a byte at a time through the SPDR (SPI Data Register)--what would be the best approach to send data to send data in the 12-bit packets from the ADC? Our first/current  through was to zero-pad the first 4 bits since they would be ignored/irrelevant anyway, and send the actual data in the least significant 12 bits.
 5. How to better/more cleanly define the SCL/SCL counter and tracker in the master Verilog code, how to use shift registers or something else to define shifting the transmit data onto the MOSI line instead of hardcoding it.
+6. Currently it works when the SCL clock line only toggles when the Arduino should be reading the data--is there a way to have the SCL clock always toggling and the Arduino just ignores it? Or is it still best to have the master changing the clock from active to idle?
 
 ADC-FPGA System:
 1.
