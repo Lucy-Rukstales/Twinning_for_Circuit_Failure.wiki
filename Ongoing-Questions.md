@@ -8,6 +8,7 @@ Arduino-FPGA Communication:
 6. Currently it works when the SCL clock line only toggles when the Arduino should be reading the data--is there a way to have the SCL clock always toggling and the Arduino just ignores it? Or is it still best to have the master changing the clock from active to idle?
 
 Slave code reading 2 bytes to get 12 bits: read each byte into separate registers, parse them together later
+Also want to make sure that ISR can't be interrupted by another ISR
 
 ADC-FPGA System:
 1.
