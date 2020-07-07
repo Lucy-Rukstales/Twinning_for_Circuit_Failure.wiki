@@ -1,7 +1,10 @@
 ## (7/7/2020)
+Arduino-FPGA Communication:
 1. Why is there a trailing 1 on the binary output in the Arduino code?
 2. What does this line do in the Arduino code: "int x = (int)myArray[0]|(int)myArray[1];"?
 3. In the Arduino code we found online, it seems as though it can only read in a max of 8-bits. Since we need to read in 12-bits, should we continue working with the Arduino code we found online, or should we write a new one from scratch?
+ADC-FPGA System:
+1.
 ## (6/30/2020)
 1. In Verilog - do pins need to be defined continuously, or do they keep their old definitions?
     * Keep their definitions.
