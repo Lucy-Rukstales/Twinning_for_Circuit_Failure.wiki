@@ -9,6 +9,7 @@ Arduino-FPGA Communication:
 
 Slave code reading 2 bytes to get 12 bits: read each byte into separate registers, parse them together later
 Also want to make sure that ISR can't be interrupted by another ISR
+For Verilog code define SS in the big case statement along with MOSI so you don't have to have separate blocks and change multiple things, could also possibly define SCL in the case statement too
 
 ADC-FPGA System:
 1.
