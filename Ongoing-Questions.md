@@ -1,3 +1,7 @@
+## (7/9/2020)
+Arduino-FPGA Communication:
+1. Without a delay between the x and y assignments in the child code, on the very first time sampling the data from the FPGA the recieved data is off, but all subsequent tests are fine, why is that?
+
 ## (7/7/2020)
 Arduino-FPGA Communication:
 1. Why is there a trailing 1 on the binary output in the Arduino code?
