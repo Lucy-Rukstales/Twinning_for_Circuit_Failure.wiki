@@ -14,6 +14,9 @@ Could run the same experiment on the Arduino and double check
 
 Make a packet buffer that's the size of the 20 counter to see if sample 0 is actually sample 0 or if it's sample 1
 
+Top Module:
+1. Ideally configurable for the ADC and the Arduino code, just change one or two parameters to vary how much and how often data is being written.
+
 ## (7/7/2020)
 Arduino-FPGA Communication:
 1. Why is there a trailing 1 on the binary output in the Arduino code?
