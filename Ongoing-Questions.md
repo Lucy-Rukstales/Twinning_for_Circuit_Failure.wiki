@@ -2,6 +2,8 @@
 Arduino-FPGA Communication:
 1. Without a delay between the x and y assignments in the child code, on the very first time sampling the data from the FPGA the recieved data is off, but all subsequent tests are fine, why is that?
 
+ADC-FPGA System:
+1. We've been testing the ADC, and are slightly confused by the results (see [ADC Testing](https://docs.google.com/spreadsheets/d/1kDp_yL9jpq3xRsFZvFfP8utniKVtEvwdp6AVEaiKPGw/edit#gid=0) for results).
 ## (7/7/2020)
 Arduino-FPGA Communication:
 1. Why is there a trailing 1 on the binary output in the Arduino code?
@@ -15,8 +17,6 @@ Slave code reading 2 bytes to get 12 bits: read each byte into separate register
 Also want to make sure that ISR can't be interrupted by another ISR
 For Verilog code define SS in the big case statement along with MOSI so you don't have to have separate blocks and change multiple things, could also possibly define SCL in the case statement too
 
-ADC-FPGA System:
-1.
 ## (6/30/2020)
 1. In Verilog - do pins need to be defined continuously, or do they keep their old definitions?
     * Keep their definitions.
