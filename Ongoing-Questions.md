@@ -12,6 +12,8 @@ Using a multi meter do a sanity check to make sure the inputs and reference volt
 Possible that we're not reading the last bit and shifting it all over
 Could run the same experiment on the Arduino and double check
 
+Make a packet buffer that's the size of the 20 counter to see if sample 0 is actually sample 0 or if it's sample 1
+
 ## (7/7/2020)
 Arduino-FPGA Communication:
 1. Why is there a trailing 1 on the binary output in the Arduino code?
