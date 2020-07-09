@@ -17,6 +17,9 @@ Make a packet buffer that's the size of the 20 counter to see if sample 0 is act
 Top Module:
 1. Ideally configurable for the ADC and the Arduino code, just change one or two parameters to vary how much and how often data is being written.
 
+Future:
+1. Could also assign sampled data to FPGA on-board memory, Jamieson has a tutorial as part of his course on how to use it.
+
 ## (7/7/2020)
 Arduino-FPGA Communication:
 1. Why is there a trailing 1 on the binary output in the Arduino code?
