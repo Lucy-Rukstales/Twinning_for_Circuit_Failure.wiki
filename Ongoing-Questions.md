@@ -4,6 +4,14 @@ Arduino-FPGA Communication:
 
 ADC-FPGA System:
 1. We've been testing the ADC, and are slightly confused by the results (see [ADC Testing](https://docs.google.com/spreadsheets/d/1kDp_yL9jpq3xRsFZvFfP8utniKVtEvwdp6AVEaiKPGw/edit#gid=0) for results).
+
+ADC could be saturating around 3.3V, why is it clamping right there?
+Could it be that the binary is output in two's complement?
+ADC can only convert positive voltages between 0 and 5V
+Using a multi meter do a sanity check to make sure the inputs and reference voltages are what we'd expect
+Possible that we're not reading the last bit and shifting it all over
+Could run the same experiment on the Arduino and double check
+
 ## (7/7/2020)
 Arduino-FPGA Communication:
 1. Why is there a trailing 1 on the binary output in the Arduino code?
