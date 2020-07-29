@@ -1,3 +1,5 @@
+## (7/30/2020)
+1. Next steps?
 ## (7/9/2020)
 Arduino-FPGA Communication:
 1. Without a delay between the x and y assignments in the child code, on the very first time sampling the data from the FPGA the recieved data is off, but all subsequent tests are fine, why is that?
