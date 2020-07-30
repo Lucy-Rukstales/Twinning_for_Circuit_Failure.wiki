@@ -2,16 +2,6 @@
 1. Next steps?
 Look at ADCs with sampling frequencies >= 1MHz, ideally under $50, but proof of concept is still the primary objective.
 Try and determine the max data storage and sampling frequency, that will then dictate the topology used for the senior design project.
-Purdue toolbox GA Simulink, uses a set of commands.
-Also look into phi 2
-LTSpice data imported into MATLAB
-Take Jack's model and reduce the number of samples, see at which point we start to have convergence issues
-Look into how to implement this GA on a processor (maybe on a Pi, GA tool can run on Python)
-Implementing GA in C shouldn't be exceptionally difficult (maybe?)
-Jack had state space model and compared capacitance values (worked in simulation)
-Issues in real implementation: simulation is purely sinusoidal but real life had lots of noise/extra harmonics,
-Output capacitance is non-linear, in initial stage it changes alot, this makes the resonance frequency change alot
-Output has 2nd order filter being sent a square wave an adjusting the current through the transistor to then implement soft switching
 
 Sidenote: Scott found a spectrum analyzer for $40, there might be a cheaper way to do the data logging, maybe future prototypes could be cheaper
 
