@@ -1,6 +1,24 @@
 ## (7/30/2020)
 1. Next steps?
-2. So the ADC has a sample rate of 100kHz, which we originally interpreted to mean that it can sample individual bits at 100kHz, and to grab a full 12 bit sample requires 20 100kHz clock cycles (the 8 bit control code plus the 12 bits of data), so it can only grab the actual sample at (1/20)(100kHz) = 5kHz. We created the ADC module based on this, and our full data logger system reflects this, as when the input signal is 5kHz the Arduino serial plotter shows a completely straight line. After re-reading the datasheet we are now thinking that the 100kHz sample speed does mean that it can grab the full 12 bit sample at 100kHz, and that consequently the clock speed should be set to (20)100kHz (2MHz). The screenshot from the datasheet confirms this, we just wanted to double check that our new interpretation of the datasheet is correct as we are now adapting the ADC module.
+Look at ADCs with sampling frequencies >= 1MHz, ideally under $50, but proof of concept is still the primary objective.
+Try and determine the max data storage and sampling frequency, that will then dictate the topology used for the senior design project.
+Purdue toolbox GA Simulink, uses a set of commands.
+Also look into phi 2
+LTSpice data imported into MATLAB
+Take Jack's model and reduce the number of samples, see at which point we start to have convergence issues
+Look into how to implement this GA on a processor (maybe on a Pi, GA tool can run on Python)
+Implementing GA in C shouldn't be exceptionally difficult (maybe?)
+Jack had state space model and compared capacitance values (worked in simulation)
+Issues in real implementation: simulation is purely sinusoidal but real life had lots of noise/extra harmonics,
+Output capacitance is non-linear, in initial stage it changes alot, this makes the resonance frequency change alot
+Output has 2nd order filter being sent a square wave an adjusting the current through the transistor to then implement soft switching
+
+Sidenote: Scott found a spectrum analyzer for $40, there might be a cheaper way to do the data logging, maybe future prototypes could be cheaper
+
+Next steps: Lucy look at memory/processing speed, Michaela look into GA and simulation, getting caught up to where Jack left off.
+
+2. So the ADC has a sample rate of 100kHz, which we originally interpreted to mean that it can sample individual bits at 100kHz, and to grab a full 12
+ bit sample requires 20 100kHz clock cycles (the 8 bit control code plus the 12 bits of data), so it can only grab the actual sample at (1/20)(100kHz) = 5kHz. We created the ADC module based on this, and our full data logger system reflects this, as when the input signal is 5kHz the Arduino serial plotter shows a completely straight line. After re-reading the datasheet we are now thinking that the 100kHz sample speed does mean that it can grab the full 12 bit sample at 100kHz, and that consequently the clock speed should be set to (20)100kHz (2MHz). The screenshot from the datasheet confirms this, we just wanted to double check that our new interpretation of the datasheet is correct as we are now adapting the ADC module.
 
 ![](https://github.com/Lucy-Rukstales/Data_Logging_Su20/blob/master/ADC_Datasheet_Snippet.JPG)
 
