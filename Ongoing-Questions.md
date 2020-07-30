@@ -15,7 +15,7 @@ Output has 2nd order filter being sent a square wave an adjusting the current th
 
 Sidenote: Scott found a spectrum analyzer for $40, there might be a cheaper way to do the data logging, maybe future prototypes could be cheaper
 
-Next steps: Lucy look at memory/processing speed, Michaela look into GA and simulation, getting caught up to where Jack left off.
+Next steps: Lucy look at memory/processing speed, look online for a current sensor (we have one but its way too expensive ($800)) just need bandwidth 2x ADC speed, look online for ADC with high sampling frequency, Michaela look into GA and simulation, getting caught up to where Jack left off.
 
 2. So the ADC has a sample rate of 100kHz, which we originally interpreted to mean that it can sample individual bits at 100kHz, and to grab a full 12
  bit sample requires 20 100kHz clock cycles (the 8 bit control code plus the 12 bits of data), so it can only grab the actual sample at (1/20)(100kHz) = 5kHz. We created the ADC module based on this, and our full data logger system reflects this, as when the input signal is 5kHz the Arduino serial plotter shows a completely straight line. After re-reading the datasheet we are now thinking that the 100kHz sample speed does mean that it can grab the full 12 bit sample at 100kHz, and that consequently the clock speed should be set to (20)100kHz (2MHz). The screenshot from the datasheet confirms this, we just wanted to double check that our new interpretation of the datasheet is correct as we are now adapting the ADC module.
