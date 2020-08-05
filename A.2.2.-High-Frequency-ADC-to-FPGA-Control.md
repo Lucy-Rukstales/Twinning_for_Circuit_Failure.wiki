@@ -7,5 +7,6 @@ The ADC selected was the DC1563A-A, a 5MHz, 12-bit, board (datasheed linked [HER
 ## Design Proposition
 ### Wiring Schematic
 ### ADC Clock Cycle Definition
+![](https://github.com/Lucy-Rukstales/Data_Logging_Su20/blob/master/Fast_Timing_Digram.JPG)
 ### Control Code
 ### Testing
