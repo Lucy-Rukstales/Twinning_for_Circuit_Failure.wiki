@@ -18,7 +18,7 @@ When working with this ADC, all processing will occur on the falling edge of the
 ![](https://github.com/Lucy-Rukstales/Data_Logging_Su20/blob/master/Timing_Digram.JPG)
 
 ### Control Code
-Using the ADC Clock Cycle Definition, [ADC_Control.v](https://github.com/Lucy-Rukstales/Data_Logging_Su20/blob/master/Slow_ADC_Read_12bit.v) was created.
+Using the ADC Clock Cycle Definition, [Slow_ADC_Read_12bit.v](https://github.com/Lucy-Rukstales/Data_Logging_Su20/blob/master/Slow_ADC_Read_12bit.v) was created.
 
 ### Testing
 (7/9) Testing is for 12 bits read through FPGA LEDs. This data has been stored in [ADC Testing](https://docs.google.com/spreadsheets/d/1kDp_yL9jpq3xRsFZvFfP8utniKVtEvwdp6AVEaiKPGw/edit#gid=0)
