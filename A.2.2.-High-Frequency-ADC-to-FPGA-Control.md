@@ -4,6 +4,10 @@ The high-frequency ADC system is to accomplish the same goals of the low-frequen
 To allow for the low-frequency system to easily be adapted to the high-frequency system, many boards were compared to find the best match. Some of the options explored include [THESE](https://docs.google.com/spreadsheets/d/1TMQojTCO37KI_jD_iJLNMQaBT711Mx73lutQQZgQCMY/edit#gid=510773511).
 
 The ADC selected was the DC1563A-A, a 5MHz, 12-bit, board (datasheed linked [HERE](https://www.analog.com/media/en/dsp-documentation/evaluation-kit-manuals/dc1563af.pdf)). This ADC demo board uses the LTC2315-12 ADC IC (datasheet linked [HERE](https://www.analog.com/media/en/technical-documentation/data-sheets/231512fa.pdf)).
+
+\* Note: The FPGA clock is 50MHz. This means that any ADC selected will only work with our code at a max clock rate of 25MHz, or roughly 1.56Msps, which is less than the ADC's capability of 5Msps.
+
+\* Note: The FPGA has two SDRAM ports, each with 512Mbits. This is a total of 1.025Gbits of data, or roughly 85.33M 12-bit samples. It would take roughly 56.61 seconds to fill memory.
 ## Design Proposition
 ### Wiring Schematic
 ### ADC Clock Cycle Definition
