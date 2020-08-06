@@ -1,3 +1,11 @@
+## (8/6/2020)
+ADC:
+1. Are we good to get the 5MHz one? Note: The FPGA can only read 12-bit samples from the ADC at a rate of 1.56Msps (I made a note explaining this in the Research section of page A.2.2).
+
+FPGA Memory:
+1. When writing to FPGA memory, what exactly does "wren" do? Is it just write enable, or does it toggle between reading and writing? 
+2. In the tutorial you posted to your 287 Canvas page, you "initialized" some of the memory addresses to numbers 1-10 in the .mif file. Why did you do this? If I want to fill the entire memory space I made, will I need to initialize the entire thing?
+
 ## (7/30/2020)
 1. Next steps?
 Look at ADCs with sampling frequencies >= 1MHz, ideally under $50, but proof of concept is still the primary objective.
