@@ -7,7 +7,7 @@ The ADC selected was the DC1563A-A, a 5MHz, 12-bit, board (datasheed linked [HER
 ## Design Proposition
 ### Wiring Schematic
 ### ADC Clock Cycle Definition
-Similar to the low-frequency ADC, all processing will occur on the falling edge of a 12.5MHz clock. The diagram below shows the data transfer control stream. This control stream was modeled after the one noted on pages 9 and 10 of the LTC2315-12 ADC IC datasheet (linked [HERE](https://www.analog.com/media/en/technical-documentation/data-sheets/231512fa.pdf)). In this diagram, SCK is the clock (12.5MHz), CS is for chip select, and SDO is for MISO (MSB First).
+Similar to the low-frequency ADC, all processing will occur on a 25MHz clock. The diagram below shows the data transfer control stream. This control stream was modeled after the one noted on pages 9 and 10 of the LTC2315-12 ADC IC datasheet (linked [HERE](https://www.analog.com/media/en/technical-documentation/data-sheets/231512fa.pdf)). In this diagram, SCK is the clock (25MHz), CS is for chip select, and SDO is for MISO (MSB First). Since this control stream involves 16 clock ticks at 25MHz, each 12-bit sample is collected at a rate of roughly 1.56MHz.
 ![](https://github.com/Lucy-Rukstales/Data_Logging_Su20/blob/master/Fast_Timing_Digram.JPG)
 ### Control Code
 Using the ADC Clock Cycle Definition and the control code from the low-frequency ADC (code linked [HERE](https://github.com/Lucy-Rukstales/Data_Logging_Su20/blob/master/Slow_ADC_Read_12bit.v)), [Fast_ADC_Read_12bit.v](https://github.com/Lucy-Rukstales/Data_Logging_Su20/blob/master/Fast_ADC_Read_12bit.v) was created.
