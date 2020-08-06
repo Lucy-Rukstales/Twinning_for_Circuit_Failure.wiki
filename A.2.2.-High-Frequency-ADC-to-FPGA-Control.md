@@ -7,7 +7,7 @@ The ADC selected was the DC1563A-A, a 5Msps, 12-bit, board (datasheed linked [HE
 
 \* Note: The FPGA clock is 50MHz. This means that any ADC selected will only work with our code at a max clock rate of 25MHz, or roughly 1.56Msps, which is less than the ADC's capability of 5Msps.
 
-\* Note: The FPGA has two SDRAM ports, each with 512Mbits. This is a total of 1.025Gbits of data, or roughly 85.33 million 12-bit samples. It would take roughly 56.61 seconds to fill memory.
+\* Note: The FPGA has two SDRAM ports, each with 512Mbits. This is a total of 1.025Gbits of data, or roughly 85.33 million 12-bit samples. It would take roughly 56.61 seconds to fill memory when sampling at the max rate of 1.56Msps.
 ## Design Proposition
 ### Wiring Schematic
 ### ADC Clock Cycle Definition
