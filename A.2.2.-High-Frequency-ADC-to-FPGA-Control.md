@@ -17,7 +17,7 @@ All processing will occur on a 25MHz clock. The diagram below shows the data tra
 Using the ADC Clock Cycle Definition and code from the low-frequency ADC ([Slow_ADC_Read_12bit.v](https://github.com/Lucy-Rukstales/Data_Logging_Su20/blob/master/Slow_ADC_Read_12bit.v)), [Fast_ADC_Read_12bit.v](https://github.com/Lucy-Rukstales/Data_Logging_Su20/blob/master/Fast_ADC_Read_12bit.v) was created.
 
 The main differences between the fast and slow codes include:
-* Fast code runs the ADC off a faster clock at 25MHz instead of 2MHz.
+* Fast code runs the ADC off a 25MHz clock instead of 2MHz.
 * Fast code eliminates "counter," the variable that measures out the scaled clock. Instead, the fast code only uses the 25MHz clock itself, "SCK."
 * Fast code has no control element (no MOSI). As soon as "CS" is pulled low, the data transfer begins. Note that data transfer now has a buffer of 0's.
 ### Testing
