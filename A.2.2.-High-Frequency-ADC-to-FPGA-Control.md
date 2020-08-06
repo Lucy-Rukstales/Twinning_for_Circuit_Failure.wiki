@@ -14,7 +14,7 @@ The ADC selected was the DC1563A-A, a 5Msps, 12-bit, board (datasheed linked [HE
 All processing will occur on a 25MHz clock. The diagram below shows the data transfer control stream. This control stream was modeled after the one noted on pages 9 and 10 of the LTC2315-12 ADC IC datasheet (linked [HERE](https://www.analog.com/media/en/technical-documentation/data-sheets/231512fa.pdf)). In this diagram, SCK is the clock (25MHz), CS is for chip select, and SDO is for MISO (MSB First). Since this control stream involves 16 clock ticks at 25MHz, each 12-bit sample is collected at a rate of roughly 1.56Msps, which is less than the ideal 5Msps.
 ![](https://github.com/Lucy-Rukstales/Data_Logging_Su20/blob/master/Fast_Timing_Digram.JPG)
 ### Control Code
-Using the ADC Clock Cycle Definition and the control code from the low-frequency ADC (code linked [HERE](https://github.com/Lucy-Rukstales/Data_Logging_Su20/blob/master/Slow_ADC_Read_12bit.v)), [Fast_ADC_Read_12bit.v](https://github.com/Lucy-Rukstales/Data_Logging_Su20/blob/master/Fast_ADC_Read_12bit.v) was created.
+Using the ADC Clock Cycle Definition and code from the low-frequency ADC ([Slow_ADC_Read_12bit.v](https://github.com/Lucy-Rukstales/Data_Logging_Su20/blob/master/Slow_ADC_Read_12bit.v)), [Fast_ADC_Read_12bit.v](https://github.com/Lucy-Rukstales/Data_Logging_Su20/blob/master/Fast_ADC_Read_12bit.v) was created.
 
 The main differences between the fast and slow codes include:
 * Fast code runs the ADC off a faster clock at 25MHz instead of 2MHz.
