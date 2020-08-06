@@ -3,7 +3,7 @@ ADC:
 1. Are we good to get the 5MHz one? Note: The FPGA can only read 12-bit samples from the ADC at a rate of 1.56Msps (I made a note explaining this in the Research section of page A.2.2).
 
 FPGA Memory:
-1. I made a test file to try to understand how to use FPGA memory (not on GitHub). When I compile it, I believe it is correctly writing data to memory, but when I try to read the data back out, it isn't correct.
+1. I made a test file to try to understand how to use FPGA memory (not on GitHub). When I compile it, I believe it is correctly writing data to memory, but when I try to read the data back out, it isn't correct. Am I correctly addressing/enabling memory?
 2. In the tutorial you posted to your 287 Canvas page, you "initialized" some of the memory addresses to numbers 1-10 in the .mif file. Why did you do this? If I want to fill the entire memory space I made, will I need to initialize the entire thing?
 
 ## (7/30/2020)
