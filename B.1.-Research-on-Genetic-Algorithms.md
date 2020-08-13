@@ -12,7 +12,6 @@ New email address for VA Tech: knolljs@vt.edu. GA secondary should be called tFi
 
 
 ### Questions regarding Jack's GA
-1. Genetic Algorithm Main Code: line 27 -- [P,GAS,bestx] = gaoptimize(@tFid_fit_Experimental,GAP,data), what is @tFid_fit_Experimental
-1: Answer: a separate file he wrote, called GA Secondary in the appendix of the WPT paper. 
+1. Genetic Algorithm Main Code: line 27 -- [P,GAS,bestx] = gaoptimize(@tFid_fit_Experimental,GAP,data), what is @tFid_fit_Experimental **Answer:** a separate file he wrote, called GA Secondary in the appendix of the WPT paper. 
 
 2. Genetic Algorithm Secondary: first lines, definitions from "para," is this from the GAP.gd definition in the main code? Will it work when the main code can run fully?
