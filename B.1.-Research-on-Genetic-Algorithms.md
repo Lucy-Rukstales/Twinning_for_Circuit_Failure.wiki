@@ -19,3 +19,5 @@ New email address for VA Tech: knolljs@vt.edu. GA secondary should be called tFi
 3. How to import data from LTspice to MATLAB and plot it (assuming just plotting Vout across load resistor vs. time): save output data to text file after simulation by file->export data as text. In Matlab: ltspicerawdata = importdata(filepath), ltspicecelldata = struct2cell(ltspicerawdata), ltspicedata = ltspicecelldata{1,1}, plot(ltspicedata(;,1),ltspicedata(:,2))
 
 4. Which capacitors are which? And in the model it looks like there's only 3 but in the state space/GA there's 4?
+
+5. With the voltage waveform needing to be a full period starting a zero and going negative first, was he just manually selecting the start and stop values from the oscilloscope data/ltspice data, or was it automated somehow? If he was doing it manually we could automate it.
