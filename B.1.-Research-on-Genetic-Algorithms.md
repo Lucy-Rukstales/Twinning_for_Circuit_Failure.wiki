@@ -11,7 +11,9 @@ GAs are optimization methods inspired by "survival of the fittest," in that the 
 New email address for VA Tech: knolljs@vt.edu. GA secondary should be called tFid_fit_Experimental, the line gapoptimize(@tFid_fit_Experimental,GAP,data) references this file. Overview of how it works: the script takes the voltage across the load resistor in a phi-2 (whether that voltage is experimental or simulated doesn't matter) and should generate the capacitor values used in the circuit to generate that output. The voltage that is loaded into the script will be a file with a full period's worth of data (the voltage output should be roughly a sine wave). The way he left it you have to pull the full period in such a way that it's the same length as the Vout that was generated in the state space model (this is calculated by Iout.*R, the length is 2002 integers long, and it starts and zero and goes negative first). He also mentioned that since the GA is basically a fancy comparison it should be possible to implement it in Verilog/VHDL, but we would have to adapt the functions from the GOSET toolbox.
 
 
-### Questions regarding Jack's GA
+### Questions
 1. Genetic Algorithm Main Code: line 27 -- [P,GAS,bestx] = gaoptimize(@tFid_fit_Experimental,GAP,data), what is @tFid_fit_Experimental Answer: a separate file he wrote, called GA Secondary in the appendix of the WPT paper. 
 
 2. Genetic Algorithm Secondary: first lines, definitions from "para," is this from the GAP.gd definition in the main code? Will it work when the main code can run fully?
+
+3. How to import data from LTspice to MATLAB
