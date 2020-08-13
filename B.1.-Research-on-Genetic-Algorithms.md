@@ -17,3 +17,5 @@ New email address for VA Tech: knolljs@vt.edu. GA secondary should be called tFi
 2. Genetic Algorithm Secondary: first lines, definitions from "para," is this from the GAP.gd definition in the main code? Will it work when the main code can run fully?
 
 3. How to import data from LTspice to MATLAB
+
+4. Which capacitors are which? And in the model it looks like there's only 3 but in the state space/GA there's 4?
