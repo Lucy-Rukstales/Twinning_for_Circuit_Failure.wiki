@@ -1,8 +1,6 @@
 # High Frequency ADC
-## Purpose & Design Requirements
-The high-frequency ADC system is to accomplish the same goals of the low-frequency system at a higher clock speed. This will allow for quick changes from the current sensor to be captured. This ADC should be selected to be at least 1MHz, translating 12-bits using SPI protocols.
-## Research
-To allow for the low-frequency system to easily be adapted to the high-frequency system, many boards were compared to find the best match. Some of the options explored include [THESE](https://docs.google.com/spreadsheets/d/1TMQojTCO37KI_jD_iJLNMQaBT711Mx73lutQQZgQCMY/edit#gid=510773511).
+## Selected ADC
+This ADC should be selected to be at least 1MHz, translating 12-bits using SPI protocols. To allow for the low-frequency system to easily be adapted to the high-frequency system, many boards were compared to find the best match. Some of the options explored include [THESE](https://docs.google.com/spreadsheets/d/1TMQojTCO37KI_jD_iJLNMQaBT711Mx73lutQQZgQCMY/edit#gid=510773511).
 
 The ADC selected was the DC1563A-A, a 5Msps, 12-bit, board (datasheed linked [HERE](https://www.analog.com/media/en/dsp-documentation/evaluation-kit-manuals/dc1563af.pdf)). This ADC demo board uses the LTC2315-12 ADC IC (datasheet linked [HERE](https://www.analog.com/media/en/technical-documentation/data-sheets/231512fa.pdf)).
 
@@ -24,10 +22,8 @@ The main differences between the fast and slow codes include:
 * Fast code has no control element (no MOSI). As soon as "CS" is pulled low, the data transfer begins. Note that data transfer now has a buffer of 0's.
 
 # Low Frequency ADC
-## Purpose & Design Requirements
-In the capacitance health-monitoring system, there is value in being able to measure the current from the capacitors. This current would typically be measured using an oscilloscope, but could be made more efficient by having it "built in". To model an oscilloscope, an ADC will translate the data from the current sensor, then sending it to an FPGA. In the initial phases of this project, this ADC should be selected to be at least 100kHz, translating 12-bits using SPI Protocols.
-## Research
-Several ADC options were explored. These options included ADC's with sampling rates from kHz to GHz range, in both board and IC format. Some of the options explored include [THESE](https://docs.google.com/spreadsheets/d/1TMQojTCO37KI_jD_iJLNMQaBT711Mx73lutQQZgQCMY/edit?usp=sharing).
+## Selected ADC
+In the initial phases of this project, this ADC should be selected to be at least 100kHz, translating 12-bits using SPI Protocols. Several ADC options were explored. These options included ADC's with sampling rates from kHz to GHz range, in both board and IC format. Some of the options explored include [THESE](https://docs.google.com/spreadsheets/d/1TMQojTCO37KI_jD_iJLNMQaBT711Mx73lutQQZgQCMY/edit?usp=sharing).
 
 The ADC selected was the MIKROE-340, a 100kHz, 12-bit, board (datasheet linked [HERE](https://download.mikroe.com/documents/add-on-boards/other/mixed-signal/easyadc/easyadc-manual-v100.pdf)). This ADC demo board uses the MCP3204 ADC IC (datasheet linked [HERE](http://ww1.microchip.com/downloads/en/DeviceDoc/21298e.pdf))
 ## Design Proposition
