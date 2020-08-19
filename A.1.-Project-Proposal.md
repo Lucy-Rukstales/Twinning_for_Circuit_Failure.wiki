@@ -6,8 +6,3 @@ For this first portion of the summer research process we will use a DE2-115 fiel
 ![](https://github.com/Lucy-Rukstales/Data_Logging_Su20/blob/master/Overview_With_Arduino.JPG)
 
 In the future, this data logging system will be applied to the "Prognostic Health Management System" to remove the need for an oscilloscope to collect data from the current sensors regarding the capacitor's health. The complete system would then process the data stored on the FPGA to monitor the health and operational status of the capacitors and the genetic algorithm (GA) would predict device failure.
-
-### Materials Needed
-* Altera DE2-115 Board
-* [MAX## 12-Bit ADC Converter](https://datasheets.maximintegrated.com/en/ds/MAX11102-MAX11117.pdf) (or equivalent)
-* Function generator to generate the analog signal to be put into the ADC
