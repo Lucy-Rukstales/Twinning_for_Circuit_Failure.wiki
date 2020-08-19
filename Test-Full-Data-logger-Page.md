@@ -3,9 +3,8 @@ In previous iterations of the "Virtual Twin for Prognostic Health Management Sys
 ![](https://github.com/Lucy-Rukstales/Data_Logging_Su20/blob/master/Overview_With_Arduino.JPG)
 The next phase of this project involves replacing the current low-frequency ADC with a high frequency ADC. This complete data logging system will succinctly replace the oscilloscope and the captured data will be analyzed to determine the capacitor's health and predict device failure. These computations will be performed through algorithms yet to be determined. Previous work has used a genetic algorithm and neural network, however we are considering a differential evolutionary setup. 
 
-## Data Logger
-### FPGA Control Code
-Top Module: 
+## FPGA Control Code
+This top module collects several 12-bit samples from the ADC (one sample at a time) then sends them to the Arduino (one sample at a time) by instantiating the submodules described below. This was most recently tested on 7/29 for 100 user-defined samples. Results were printed on the Serial Monitor/Plotter using the Arduino_Read.ino code. Note: in order to change the number of samples, storage sizes in Data_Control.v and Arduino_Read.ino need to be altered. Results from this test and others has been stored in [System Testing](https://docs.google.com/spreadsheets/d/1ZOBRYjKqRgQsAfRXxGJh12poaCTNiG7sP7E-bKDHwbI/edit?usp=sharing); this document details how on average, the system has a 2.03% error rate for DC signals and 1.98% error rate for sine waves.
 * [Data_Collector.v](https://github.com/Lucy-Rukstales/Data_Logging_Su20/blob/master/Data_Collector.v) - Collects several 12-bit samples from the ADC (one sample at a time) then sends them to the Arduino (one sample at a time)
 
 Sub Modules:
