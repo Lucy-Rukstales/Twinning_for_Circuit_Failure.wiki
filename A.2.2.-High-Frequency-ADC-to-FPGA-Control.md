@@ -21,4 +21,3 @@ The main differences between the fast and slow codes include:
 * Fast code runs the ADC off a 50MHz clock instead of 2MHz.
 * Fast code eliminates "counter," the variable that measures out the scaled clock. Instead, the fast code only uses the 50MHz clock itself, "clk."
 * Fast code has no control element (no MOSI). As soon as "CS" is pulled low, the data transfer begins. Note that data transfer now has a buffer of 0's.
-### Testing
