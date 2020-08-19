@@ -1,4 +1,4 @@
-### Low Frequency ADC
+# Low Frequency ADC
 ## Purpose & Design Requirements
 In the capacitance health-monitoring system, there is value in being able to measure the current from the capacitors. This current would typically be measured using an oscilloscope, but could be made more efficient by having it "built in". To model an oscilloscope, an ADC will translate the data from the current sensor, then sending it to an FPGA. In the initial phases of this project, this ADC should be selected to be at least 100kHz, translating 12-bits using SPI Protocols.
 
