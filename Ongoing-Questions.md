@@ -1,4 +1,4 @@
-## (8/20/2020)
+## (8/26/2020)
 1. Does the high level system design look correct? Are any questions missing? Can we answer any of these?
 ![](https://github.com/Lucy-Rukstales/Twinning_for_Circuit_Failure/blob/master/High_Level_System_Design.JPG)
 ## (8/6/2020)
