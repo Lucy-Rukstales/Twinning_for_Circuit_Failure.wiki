@@ -1,3 +1,6 @@
+## (8/20/2020)
+1. Does the high level system design look correct? Are any questions missing? Can we answer any of these?
+![](https://github.com/Lucy-Rukstales/Twinning_for_Circuit_Failure/blob/master/High_Level_System_Design.JPG)
 ## (8/6/2020)
 ADC:
 1. Are we good to get the 5MHz one? Note: The FPGA can only read 12-bit samples from the ADC at a rate of 1.56Msps (I made a note explaining this in the Research section of page A.2.2).
