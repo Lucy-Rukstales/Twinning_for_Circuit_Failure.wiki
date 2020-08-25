@@ -5,6 +5,10 @@
 
 2. For the tabu search, the Wikipedia article describes the traveling salesman example, in which the criteria to compare solutions is straightforward (the distance between each city and the total distance traveled). What is the fitness function/criteria we will compare the potential capacitance value solutions to to determine which solution is better for our application?
 
+3. Tabu Search:  Are multiple new neighborhoods created as the search narrows, or is the final solution selected from a single new neighborhood?
+
+4. The Wikipedia page mentioned that Tabu Search is similar to Simulated Annealing (other similar algorithms were also listed at the end).  Should we look into these/consider them for our project?
+
 ## (8/6/2020)
 ADC:
 1. Are we good to get the 5MHz one? Note: The FPGA can only read 12-bit samples from the ADC at a rate of 1.56Msps (I made a note explaining this in the Research section of page A.2.2).
