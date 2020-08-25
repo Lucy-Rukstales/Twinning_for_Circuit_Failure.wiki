@@ -3,7 +3,7 @@
     * Add - What exactly is a "state space model?" What does it do for this project? How should we use it?
 ![](https://github.com/Lucy-Rukstales/Twinning_for_Circuit_Failure/blob/master/High_Level_System_Design.JPG)
 
-2. For the tabu search, the Wikipedia article describes the traveling salesman example, the criteria to compare solutions is straightforward (the distance between each city and the total distance traveled). What is the fitness function/criteria we will compare the potential capacitance value solutions to to determine which solution is better for our application.
+2. For the tabu search, the Wikipedia article describes the traveling salesman example, in which the criteria to compare solutions is straightforward (the distance between each city and the total distance traveled). What is the fitness function/criteria we will compare the potential capacitance value solutions to to determine which solution is better for our application?
 
 ## (8/6/2020)
 ADC:
