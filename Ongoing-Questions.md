@@ -2,6 +2,9 @@
 1. Does the high level system design look correct? Are any questions missing? Can we answer any of these?
     * Add - What exactly is a "state space model?" What does it do for this project? How should we use it?
 ![](https://github.com/Lucy-Rukstales/Twinning_for_Circuit_Failure/blob/master/High_Level_System_Design.JPG)
+
+2. For the tabu search, the Wikipedia article describes the traveling salesman example, the criteria to compare solutions is straightforward (the distance between each city and the total distance traveled). What is the fitness function/criteria we will compare the potential capacitance value solutions to to determine which solution is better for our application.
+
 ## (8/6/2020)
 ADC:
 1. Are we good to get the 5MHz one? Note: The FPGA can only read 12-bit samples from the ADC at a rate of 1.56Msps (I made a note explaining this in the Research section of page A.2.2).
