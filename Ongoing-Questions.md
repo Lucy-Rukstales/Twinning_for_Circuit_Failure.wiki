@@ -1,3 +1,5 @@
+## (9/2/2020)
+![](https://github.com/Lucy-Rukstales/Twinning_for_Circuit_Failure/blob/master/High_Level_System_Design_2.JPG)
 ## (8/26/2020)
 1. Does the high level system design look correct? Are any questions missing? Can we answer any of these?
     * Add - What exactly is a "state space model?" What does it do for this project? How should we use it?
