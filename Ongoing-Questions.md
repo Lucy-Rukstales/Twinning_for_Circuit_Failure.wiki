@@ -1,17 +1,16 @@
 ## (9/2/2020)
+Update:
 ![](https://github.com/Lucy-Rukstales/Twinning_for_Circuit_Failure/blob/master/High_Level_System_Design_2.JPG)
 Additional questions:
 1. The boost converter we will actually be testing, is it like the schematic in the system diagram? Or is that an unrealistic "real life" implementation? For instance, the pre-fab boost converters we were looking at were much more complicated and involved voltage regulators and other components.
 ![](https://github.com/Lucy-Rukstales/Twinning_for_Circuit_Failure/blob/master/Example%20Complex%20Circuit%20from%20IC%20Datasheet.JPG)
 ## (8/26/2020)
 1. Does the high level system design look correct? Are any questions missing? Can we answer any of these?
-    * Add - What exactly is a "state space model?" What does it do for this project? How should we use it?
+    * See [THIS DOCUMENT](https://docs.google.com/document/d/1gO0MYSCgDPXcmxmuyOl-gQS-ToeGGZs18YgVkykyEsk/edit) for question updates and answers.
 ![](https://github.com/Lucy-Rukstales/Twinning_for_Circuit_Failure/blob/master/High_Level_System_Design.JPG)
 
 2. For the tabu search, the Wikipedia article describes the traveling salesman example, in which the criteria to compare solutions is straightforward (the distance between each city and the total distance traveled). What is the fitness function/criteria we will compare the potential capacitance value solutions to to determine which solution is better for our application?
-
 3. Tabu Search:  Are multiple new neighborhoods created as the search narrows, or is the final solution selected from a single new neighborhood?
-
 4. The Wikipedia page mentioned that Tabu Search is similar to Simulated Annealing (other similar algorithms were also listed at the end).  Should we look into these/consider them for our project?
 
 ## (8/6/2020)
