@@ -3,7 +3,7 @@
 
 
 
-## Previous Work Completed : Jack Knoll's implementation using a Genetic Algorithm
+## Previous Approach(es) : Genetic Algorithm
 "In research done outside the scope of the senior design project, a method was explored to identify the capacitances in the Φ2. This method for capacitor age identification requires only that the output of the inverter be measured. Known values of switching frequency, input voltage, load resistance, and inductances are then applied to the state space model along with capacitances generated using a MATLAB®-based package for solving optimization problems called the Genetic Optimization System Engineering Toolbox (GOSET). The basic operation of a genetic algorithm is as follows. Individuals – in this case sets of capacitances – are applied to a model of a system to generate a theoretical output. Those individuals are assigned a fitness value related to how closely the generated theoretical output matches its measured counterpart. The higher the fitness value an individual has, the more likely it is to contribute its component genes (individual capacitances) to individuals in the next generation. The goal is to reach some final generation where all individuals are identical. Capacitance guesses were limited to between their initial values and 90% of that value for this application to limit the number of initial individuals and generations required to identify the capacitances. Using this method, the code in appendix E and F, and data collected before the resistor was replaced, we were able to properly identify an intentional 10% change in Cs."
 ### GOSET (Genetic Optimization System Engineering Tool) Manual
 1. This is the toolbox Jack utilized when creating his genetic algorithm to monitor the health of the capacitor.
