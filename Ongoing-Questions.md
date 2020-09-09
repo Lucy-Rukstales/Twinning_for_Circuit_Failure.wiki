@@ -6,6 +6,7 @@ Circuit:
 4. I found [this paper](https://drive.google.com/drive/u/0/folders/1_ZU-pMQ3EOcW2LNR5ObKzYPAp1GzZxdc) pages 7-9, could this be helpful in developing a mathematical model?
 
 Algorithm:
+0. Go over [initial attempt at solution](https://github.com/Lucy-Rukstales/Twinning_for_Circuit_Failure/blob/master/Tabu_Search_Example.cpp) (finds local min not global min), in matlab
 1. The paper says that the test functions are first transformed into standard forms defined in the interval [0, 16]--what is this/how is it accomplished/is is something we should be concerned with?
 2. When generating neighbors from the current best solution, do we come up with our own function/formula to generate them (ie. do we choose to add/subtract/multiply/some combination thereof to get the best range of neighbors for each new solution?)
 
