@@ -2,6 +2,8 @@
 Circuit: 
 1. Dr. Scott mentioned accounting for capacitance and ESR - should we also account for inductor resistance?
 2. The chapter from Hart only goes through continuous/stead-state operation, will we also be concerned with discontinuous operation?
+
+
 Algorithm:
 1. The paper says that the test functions are first transformed into standard forms defined in the interval [0, 16]--what is this/how is it accomplished/is is something we should be concerned with?
 2. When generating neighbors from the current best solution, do we come up with our own function/formula to generate them (ie. do we choose to add/subtract/multiply/some combination thereof to get the best range of neighbors for each new solution?)
