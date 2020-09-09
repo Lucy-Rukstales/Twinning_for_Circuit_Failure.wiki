@@ -3,7 +3,7 @@ Circuit:
 1. Dr. Scott mentioned accounting for capacitance and ESR - should we also account for inductor resistance?
 2. The [chapter from Hart](https://github.com/Lucy-Rukstales/Twinning_for_Circuit_Failure/blob/master/Boost%20Converter%20Analysis%20from%20Hart.pdf) only goes through continuous/stead-state operation, will we also be concerned with discontinuous operation? Do we need more information/readings about boost converters?
 3. Initial [boost converter observations](https://github.com/Lucy-Rukstales/Twinning_for_Circuit_Failure/blob/master/Handdrawn%20Schematic%20Draft%201.pdf)
-4. I found [this paper](https://drive.google.com/drive/u/0/folders/1_ZU-pMQ3EOcW2LNR5ObKzYPAp1GzZxdc) pages 7-9, could this be helpful in developing a mathematical model?
+4. We found [this paper](https://drive.google.com/drive/u/0/folders/1_ZU-pMQ3EOcW2LNR5ObKzYPAp1GzZxdc) pages 7-9, could this be helpful in developing a mathematical model?
 
 Algorithm:
 1. Go over [initial attempt at solution](https://github.com/Lucy-Rukstales/Twinning_for_Circuit_Failure/blob/master/Tabu_Search_Example.cpp) (finds local min not global min), in matlab
