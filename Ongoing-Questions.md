@@ -16,8 +16,8 @@ Circuit:
 7. For adjusting the current and voltage the instructions say to leave the output open and adjust the V-ADJ potentiometer, so can we sometimes have the module powered on with the output not connected to anything?
 
 Algorithm:
-Check out the C code for the example problem
-[MATLAB](https://github.com/Lucy-Rukstales/Twinning_for_Circuit_Failure/blob/master/Tabu_MichaelaSolution_Modified.m)
+Check out the C code for the example problem/
+[MATLAB](https://github.com/Lucy-Rukstales/Twinning_for_Circuit_Failure/blob/master/Tabu_MichaelaSolution_Modified.m)/
 [C](https://github.com/Lucy-Rukstales/Twinning_for_Circuit_Failure/blob/master/TabuSearch.cpp)
 
 ## (9/9/20)
