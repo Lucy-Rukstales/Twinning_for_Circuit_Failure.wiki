@@ -1,13 +1,19 @@
 ## (9/16/20)
 Circuit:
-1. What do you mean by "make up some wires for the converter"?
+1. What do you mean by "make up some wires for the converter"? Do we need 12 gauge copper wires or some equivalent as the max output current in 20A?
 2.  How do we determine an appropriate load resistor?
+
    -(max output voltage/max output current)?
+
    -(max output voltage)^2/(max output power)?
+
    -some other method?
+
 3. Does the board not already include a load resistor?  Are we adding a pull-down resistor?
-4. Should the UVLO LED be on before we do anything?
+4. Should the UVLO (under voltage lockout) LED be on before we do anything?
 5. We are thinking 12V for the input power supply because it is the default and shouldn't need the UVLO
+6. The video shows the user connecting the output directly to a multimeter--is this not good practice?
+7. For adjusting the current and voltage the instructions say to leave the output open and adjust the V-ADJ potentiometer, so can we sometimes have the module powered on with the output not connected to anything?
 
 Algorithm:
 
