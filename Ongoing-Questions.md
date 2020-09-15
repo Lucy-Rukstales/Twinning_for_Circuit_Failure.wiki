@@ -1,3 +1,15 @@
+## (9/16/20)
+Circuit:
+1. What do you mean by "make up some wires for the converter"?
+2.  How do we determine an appropriate load resistor?
+   -(max output voltage/max output current)?
+   -(max output voltage)^2/(max output power)?
+3. Does the board not already include a load resistor?  Are we adding a pull-down resistor?
+4. Should the UVLO LED be on before we do anything?
+5. We are thinking 12V for the input power supply because it is the default and shouldn't need the UVLO
+
+Algorithm:
+
 ## (9/9/20)
 Circuit: 
 1. Dr. Scott mentioned accounting for capacitance and ESR - should we also account for inductor resistance?
