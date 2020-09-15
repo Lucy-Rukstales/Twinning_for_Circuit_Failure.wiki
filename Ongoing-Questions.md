@@ -4,6 +4,7 @@ Circuit:
 2.  How do we determine an appropriate load resistor?
    -(max output voltage/max output current)?
    -(max output voltage)^2/(max output power)?
+   -some other method?
 3. Does the board not already include a load resistor?  Are we adding a pull-down resistor?
 4. Should the UVLO LED be on before we do anything?
 5. We are thinking 12V for the input power supply because it is the default and shouldn't need the UVLO
