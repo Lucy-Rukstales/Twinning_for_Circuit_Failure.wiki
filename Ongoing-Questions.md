@@ -1,24 +1,24 @@
 ## (9/16/20)
 Circuit:
 1. What do you mean by "make up some wires for the converter"? Do we need 12 gauge copper wires or some equivalent as the max output current in 20A?
+    * Yes, 12-16 gauge (9/16)
 2.  How do we determine an appropriate load resistor? Maximum device ratings?
-
-   -(max output voltage/max output current) -> 30V/20A = 1.5 Ohms
-
-   -(max output voltage)^2/(max output power) -> 30V^2/1500W = 0.6 Ohms
-
-   -some other method? 50 Ohms/1000 Ohms?
-
+    * (max output voltage/max output current) -> 30V/20A = 1.5 Ohms
+    * (max output voltage)<sup>2</sup>/(max output power) -> 30V<sup>2</sup>/1500W = 0.6 Ohms
+    * some other method? 50 Ohms/1000 Ohms?
 3. Does the board not already include a load resistor?  Are we adding a pull-down resistor?
+    * Don't know if it includes a load resistor (he didn't see one on the board) - perhaps they are sensing for a load or the capacitors are heating up (in the video) (9/16)
 4. Should the UVLO (under voltage lockout) LED be on before we do anything?
+    * He wouldn't expect it to be (9/16)
 5. We are thinking 12V for the input power supply because it is the default and shouldn't need the UVLO
+    * He said 12V is a good starting place, but put the 1kOhm resistor on the output (9/16)
 6. The [video](https://youtu.be/kSq8tE51TKs) (starting around 35 seconds) shows the user connecting the output directly to a multimeter--is this not good practice?
+    * We could, but be cautious - pay attention to smells/sounds when running the board (9/16)
 7. For adjusting the current and voltage the instructions say to leave the output open and adjust the V-ADJ potentiometer, so can we sometimes have the module powered on with the output not connected to anything?
 
-Algorithm:\
-Check out the functioning code for the example problem\
-[MATLAB](https://github.com/Lucy-Rukstales/Twinning_for_Circuit_Failure/blob/master/Tabu_MichaelaSolution_Modified.m)\
-[C](https://github.com/Lucy-Rukstales/Twinning_for_Circuit_Failure/blob/master/TabuSearch.cpp)
+Algorithm:
+* [MATLAB](https://github.com/Lucy-Rukstales/Twinning_for_Circuit_Failure/blob/master/Tabu_MichaelaSolution_Modified.m)
+* [C](https://github.com/Lucy-Rukstales/Twinning_for_Circuit_Failure/blob/master/TabuSearch.cpp)
 
 ## (9/9/20)
 Circuit: 
