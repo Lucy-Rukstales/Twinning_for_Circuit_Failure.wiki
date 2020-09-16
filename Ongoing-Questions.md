@@ -12,7 +12,7 @@ Circuit:
 3. Does the board not already include a load resistor?  Are we adding a pull-down resistor?
 4. Should the UVLO (under voltage lockout) LED be on before we do anything?
 5. We are thinking 12V for the input power supply because it is the default and shouldn't need the UVLO
-6. The [video](https://youtu.be/kSq8tE51TKs) shows the user connecting the output directly to a multimeter--is this not good practice?
+6. The [video](https://youtu.be/kSq8tE51TKs) (starting around 35 seconds) shows the user connecting the output directly to a multimeter--is this not good practice?
 7. For adjusting the current and voltage the instructions say to leave the output open and adjust the V-ADJ potentiometer, so can we sometimes have the module powered on with the output not connected to anything?
 
 Algorithm:\
