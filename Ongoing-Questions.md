@@ -1,13 +1,13 @@
 ## (9/16/20)
 Circuit:
 1. What do you mean by "make up some wires for the converter"? Do we need 12 gauge copper wires or some equivalent as the max output current in 20A?
-2.  How do we determine an appropriate load resistor?
+2.  How do we determine an appropriate load resistor? Maximum device ratings?
 
-   -(max output voltage/max output current)?
+   -(max output voltage/max output current) -> 30V/20A = 1.5 Ohms
 
-   -(max output voltage)^2/(max output power)?
+   -(max output voltage)^2/(max output power) -> 30V^2/1500W = 0.6 Ohms
 
-   -some other method?
+   -some other method? 50 Ohms/1000 Ohms?
 
 3. Does the board not already include a load resistor?  Are we adding a pull-down resistor?
 4. Should the UVLO (under voltage lockout) LED be on before we do anything?
