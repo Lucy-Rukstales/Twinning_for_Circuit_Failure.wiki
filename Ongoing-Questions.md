@@ -1,3 +1,7 @@
+## (9/23/20)
+![](https://github.com/Lucy-Rukstales/Twinning_for_Circuit_Failure/blob/master/High_Level_System_Design_3.JPG)
+1. How exactly does the voltage sensor work? Will its output need to be scaled?
+2. ESR..?
 ## (9/16/20)
 Circuit:
 1. What do you mean by "make up some wires for the converter"? Do we need 12 gauge copper wires or some equivalent as the max output current in 20A?
