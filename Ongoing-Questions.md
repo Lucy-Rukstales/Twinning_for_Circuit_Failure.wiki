@@ -1,5 +1,7 @@
 ## (9/23/20)
+Update:
 ![](https://github.com/Lucy-Rukstales/Twinning_for_Circuit_Failure/blob/master/High_Level_System_Design_3.JPG)
+Questions:
 1. How exactly does the voltage sensor work? Will its output need to be scaled?
 2. ESR..?
 ## (9/16/20)
