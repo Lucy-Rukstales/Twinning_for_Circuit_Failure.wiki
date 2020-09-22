@@ -4,9 +4,11 @@ Update:
 Questions:
 1. How exactly does the voltage sensor work? Will its output need to be scaled?
 2. ESR..?\
-Circuit:
+Circuit:\
 [Boost Converter Test Results](https://docs.google.com/spreadsheets/d/12YGfTN5affhG5zEK-LJ8hn2nyTRYgJYLlB808iHI6HY/edit#gid=0)\
 For the 50 Ohm resistor, current went way up when the converter was operating - didn't want to cause issues, so we stopped testing with that resistor.
+Algorithm:
+
 ## (9/16/20)
 Circuit:
 1. What do you mean by "make up some wires for the converter"? Do we need 12 gauge copper wires or some equivalent as the max output current in 20A?
