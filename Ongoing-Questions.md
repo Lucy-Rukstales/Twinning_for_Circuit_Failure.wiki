@@ -8,7 +8,6 @@ Circuit:\
 [Boost Converter Test Results](https://docs.google.com/spreadsheets/d/12YGfTN5affhG5zEK-LJ8hn2nyTRYgJYLlB808iHI6HY/edit#gid=0)\
 For the 50 Ohm resistor, current went way up when the converter was operating - didn't want to cause issues, so we stopped testing with that resistor.\
 Algorithm:
-1.
 
 ## (9/16/20)
 Circuit:
