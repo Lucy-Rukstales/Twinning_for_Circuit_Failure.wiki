@@ -3,12 +3,13 @@ Update:
 ![](https://github.com/Lucy-Rukstales/Twinning_for_Circuit_Failure/blob/master/High_Level_System_Design_3.JPG)
 Questions:
 1. How exactly does the voltage sensor work? Will its output need to be scaled?
-2. ESR..?\
+    * There is a high voltage side and a 12-15V side of the voltage sensor. We can create/find a clamping circuit to further scale the voltage (for input into the ADC) (9/23)
+2. ESR..?
+    * We can approximate ESR for the capacitor by looking at the datasheet.
 Circuit:
 ![](https://github.com/Lucy-Rukstales/Twinning_for_Circuit_Failure/blob/master/Capacitance%20equation.JPG)\
 [Boost Converter Test Results](https://docs.google.com/spreadsheets/d/12YGfTN5affhG5zEK-LJ8hn2nyTRYgJYLlB808iHI6HY/edit#gid=0)\
 For the 50 Ohm resistor, current went way up when the converter was operating - didn't want to cause issues, so we stopped testing with that resistor.\
-Algorithm:
 
 ## (9/16/20)
 Circuit:
