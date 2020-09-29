@@ -5,6 +5,7 @@ Capacitor and resistor values determined from t = R*C, t should be 10x period of
 ### Boost Converter - [testing](https://docs.google.com/spreadsheets/d/12YGfTN5affhG5zEK-LJ8hn2nyTRYgJYLlB808iHI6HY/edit#gid=0)
 ![Boost Converter Ripple](https://github.com/Lucy-Rukstales/Twinning_for_Circuit_Failure/blob/master/BoostConverterRipple.png)
 Voltage Sensor:  Double check - the voltage sensor steps up the current?  So depending on the chosen resistors, the output voltage will actually be higher than the input voltage?
+### Capacitors
 ## (9/23/20)
 Update:
 ![](https://github.com/Lucy-Rukstales/Twinning_for_Circuit_Failure/blob/master/High_Level_System_Design_3.JPG)
