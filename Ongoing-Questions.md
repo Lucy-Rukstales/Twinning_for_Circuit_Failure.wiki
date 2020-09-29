@@ -1,5 +1,6 @@
 ## (9/30/20)
 ![Boost Converter Ripple](https://github.com/Lucy-Rukstales/Twinning_for_Circuit_Failure/blob/master/BoostConverterRipple.png)
+Voltage Sensor:  Double check - the voltage sensor steps up the current?  So depending on the chosen resistors, the output voltage will actually be higher than the input voltage?
 ## (9/23/20)
 Update:
 ![](https://github.com/Lucy-Rukstales/Twinning_for_Circuit_Failure/blob/master/High_Level_System_Design_3.JPG)
