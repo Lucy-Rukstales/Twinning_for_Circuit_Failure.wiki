@@ -1,4 +1,6 @@
 ## (9/30/20)
+![Clamping Circuit](https://github.com/Lucy-Rukstales/Twinning_for_Circuit_Failure/blob/master/Clamping%20Circuit.JPG)
+Capacitor and resistor values determined from t = R*C, t should be 10x period of input signal (switching period for boost converter = 6.667e-6 seconds)
 ![Boost Converter Ripple](https://github.com/Lucy-Rukstales/Twinning_for_Circuit_Failure/blob/master/BoostConverterRipple.png)
 Voltage Sensor:  Double check - the voltage sensor steps up the current?  So depending on the chosen resistors, the output voltage will actually be higher than the input voltage?
 ## (9/23/20)
