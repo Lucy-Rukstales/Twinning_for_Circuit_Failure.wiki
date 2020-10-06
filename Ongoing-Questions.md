@@ -1,3 +1,8 @@
+## (10/7/20)
+### Circuit:
+![Capacitors](https://docs.google.com/spreadsheets/d/1ywVD45BqRC0CCwI52Y2jhsxn0A6JYIFuOXDslYCA1Q4/edit#gid=0)
+The things to plug the capacitors into?
+
 ## (9/30/20)
 ### Clamping Circuit
 ![Clamping Circuit](https://github.com/Lucy-Rukstales/Twinning_for_Circuit_Failure/blob/master/Clamping%20Circuit.JPG)
