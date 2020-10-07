@@ -2,9 +2,9 @@
 ### Circuit:
 MATLAB script, discrepancies between calculations, simulations, experimental values
 
-[Capacitors](https://docs.google.com/spreadsheets/d/1ywVD45BqRC0CCwI52Y2jhsxn0A6JYIFuOXDslYCA1Q4/edit#gid=0) and the things to plug the capacitors into?\n
-[Ripple(?) with AC Coupling](https://github.com/Lucy-Rukstales/Twinning_for_Circuit_Failure/blob/master/AC_Coupling_Ripple_vs_Time_Full.png)\n
-[Zoomed](https://github.com/Lucy-Rukstales/Twinning_for_Circuit_Failure/blob/master/AC_Coupling_Ripple_vs_Time_Zoomed.png)\n
+[Capacitors](https://docs.google.com/spreadsheets/d/1ywVD45BqRC0CCwI52Y2jhsxn0A6JYIFuOXDslYCA1Q4/edit#gid=0) and the things to plug the capacitors into?
+![Ripple(?) with AC Coupling](https://github.com/Lucy-Rukstales/Twinning_for_Circuit_Failure/blob/master/AC_Coupling_Ripple_vs_Time_Full.png)
+![Zoomed](https://github.com/Lucy-Rukstales/Twinning_for_Circuit_Failure/blob/master/AC_Coupling_Ripple_vs_Time_Zoomed.png)
 
 ## (9/30/20)
 ### Clamping Circuit
