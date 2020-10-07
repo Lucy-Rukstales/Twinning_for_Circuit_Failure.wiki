@@ -1,5 +1,7 @@
 ## (10/7/20)
 ### Circuit:
+MATLAB script, discrepancies between calculations, simulations, experimental values
+
 [Capacitors](https://docs.google.com/spreadsheets/d/1ywVD45BqRC0CCwI52Y2jhsxn0A6JYIFuOXDslYCA1Q4/edit#gid=0) and the things to plug the capacitors into?
 
 ## (9/30/20)
