@@ -1,3 +1,5 @@
+## (10/21/20)
+![
 ## (10/7/20)
 ### Circuit:
 MATLAB script, discrepancies between calculations, simulations, experimental values
