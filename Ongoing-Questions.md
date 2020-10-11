@@ -1,6 +1,7 @@
 ## (10/21/20)
 ![Drain to Source Voltage Measured from Inductor to Input Terminal Ground](https://github.com/Lucy-Rukstales/Twinning_for_Circuit_Failure/blob/master/Drain_to_Source_Voltage_Inductor_and_Input_Terminal.png)
 ![Drain to Source Voltage Measured across the Switch](https://github.com/Lucy-Rukstales/Twinning_for_Circuit_Failure/blob/master/Drain_to_Source_Voltage_Switch.png)
+![Drain to Source Voltage Measured across the Switch Oscilloscope Image](https://github.com/Lucy-Rukstales/Twinning_for_Circuit_Failure/blob/master/Drain_to_Source_Voltage_Switch.png)
 ## (10/7/20)
 ### Circuit:
 MATLAB script, discrepancies between calculations, simulations, experimental values
