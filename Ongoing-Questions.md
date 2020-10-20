@@ -1,7 +1,8 @@
 ## (10/21/20)
 ### Circuit
 1. Measuring voltage ripple--ignore the spikes?
-2. Measuring ESR? Nichion datasheets don't include ESR?
+2. Measuring ESR? Nichion datasheets don't include ESR? ESR in simulation?
+3. LTSpice simulation, inductor current and VDS look like CM, output ripple has weird spikes
 3. Experimental versus simulated versus calculated [google sheet](https://docs.google.com/spreadsheets/d/1KCgZWszhKjb4X0dFxXyI5SFbMY_xftsDa98fQqIQUQk/edit#gid=0)
 
 ![Boost Converter Output Voltage](https://github.com/Lucy-Rukstales/Twinning_for_Circuit_Failure/blob/master/Boost_Converter_Output_Voltage.png)
