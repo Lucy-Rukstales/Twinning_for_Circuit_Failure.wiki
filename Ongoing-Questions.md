@@ -5,6 +5,8 @@
 3. LTSpice simulation, inductor current and VDS look like CM, output ripple has weird spikes [google folder](https://drive.google.com/drive/folders/1gb1Pdzip383liWRyX0MsSH8_qQp4H_qE?usp=sharing)
 3. Experimental versus simulated versus calculated [google sheet](https://docs.google.com/spreadsheets/d/1KCgZWszhKjb4X0dFxXyI5SFbMY_xftsDa98fQqIQUQk/edit#gid=0)
 
+
+## (10/14/20)
 ![Boost Converter Output Voltage](https://github.com/Lucy-Rukstales/Twinning_for_Circuit_Failure/blob/master/Boost_Converter_Output_Voltage.png)
 ![Drain to Source Voltage Measured from Inductor to Input Terminal Ground](https://github.com/Lucy-Rukstales/Twinning_for_Circuit_Failure/blob/master/Drain_to_Source_Voltage_Inductor_and_Input_Terminal.png)
 ![Drain to Source Voltage Measured across the Switch](https://github.com/Lucy-Rukstales/Twinning_for_Circuit_Failure/blob/master/Drain_to_Source_Voltage_Switch.png)
