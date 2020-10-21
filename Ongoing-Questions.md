@@ -1,7 +1,7 @@
 ## (10/21/20)
 ### Circuit
 1. Measuring voltage ripple--ignore the spikes? I.e. between data sets 5 and 6 [google sheet](https://docs.google.com/document/d/1jQKbENLEIudn8wUubqEpkMAE9NLTErnNBLTvCOVYng0/edit?usp=sharing)
-2. Measuring ESR? Nichion datasheets don't include ESR? ESR in simulation?
+2. Measuring ESR? Nichion datasheets don't include ESR? ESR in simulation? [using scope and function generator](https://www.element14.com/community/community/element14-presents/workbenchwednesdays/blog/2019/06/19/measuring-an-aluminum-electrolytic-capacitors-esr)
 3. LTSpice simulation, inductor current and VDS look like CM, output ripple has weird spikes [google folder](https://drive.google.com/drive/folders/1gb1Pdzip383liWRyX0MsSH8_qQp4H_qE?usp=sharing)
 3. Experimental versus simulated versus calculated [google sheet](https://docs.google.com/spreadsheets/d/1KCgZWszhKjb4X0dFxXyI5SFbMY_xftsDa98fQqIQUQk/edit#gid=0)
 
