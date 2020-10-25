@@ -1,3 +1,6 @@
+## (10/28/2020)
+### ADC
+![](https://github.com/Lucy-Rukstales/Twinning_for_Circuit_Failure/blob/master/SCK_1MHz.BMP)
 ## (10/21/20)
 ### Circuit
 1. Measuring voltage ripple--ignore the spikes? I.e. between data sets 5 and 6 [google sheet](https://docs.google.com/document/d/1jQKbENLEIudn8wUubqEpkMAE9NLTErnNBLTvCOVYng0/edit?usp=sharing)
