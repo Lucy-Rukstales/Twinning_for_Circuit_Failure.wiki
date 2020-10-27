@@ -5,7 +5,7 @@
 ### Algorithm
 Results:
 Observed Data from 10/13/20 Boost Converter Testing (Nichion Capacitors:  22uF and two 1uF = 24 uF)\
-Solution Given by algorithm:  14.1uF (3 4.7uF Nichion)
+Solution Given by algorithm:  14.1uF (3 x 4.7uF Nichion)
 ![](https://github.com/Lucy-Rukstales/Twinning_for_Circuit_Failure/blob/master/TestDataTest%20Results.png)
 
 ## (10/21/20)
