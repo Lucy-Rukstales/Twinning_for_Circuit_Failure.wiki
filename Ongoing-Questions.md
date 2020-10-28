@@ -8,6 +8,11 @@ Observed Data from 10/13/20 Boost Converter Testing (Nichion Capacitors:  22uF a
 Solution Given by algorithm:  14.1uF (3 x 4.7uF Nichion)
 ![](https://github.com/Lucy-Rukstales/Twinning_for_Circuit_Failure/blob/master/TestDataTest%20Results.png)
 
+### Circuit
+Without ESL very small triangular ripple
+With ESL much larger ripple but very spike-y
+![](https://github.com/Lucy-Rukstales/Twinning_for_Circuit_Failure/blob/master/Boost_Sim_10_28.jpg)
+
 ## (10/21/20)
 ### Circuit
 1. Measuring voltage ripple--ignore the spikes? I.e. between data sets 5 and 6 [google sheet](https://docs.google.com/document/d/1jQKbENLEIudn8wUubqEpkMAE9NLTErnNBLTvCOVYng0/edit?usp=sharing)
