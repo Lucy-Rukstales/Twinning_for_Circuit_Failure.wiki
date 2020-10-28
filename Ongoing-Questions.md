@@ -11,7 +11,7 @@ Solution Given by algorithm:  14.1uF (3 x 4.7uF Nichion)
 ### Circuit
 Without ESL very small triangular ripple
 With ESL much larger ripple but very spike-y
-![](https://github.com/Lucy-Rukstales/Twinning_for_Circuit_Failure/blob/master/Boost_Sim_10_28.jpg)
+![](https://github.com/Lucy-Rukstales/Twinning_for_Circuit_Failure/blob/master/Boost%20Converter%20Simulations%2010-28.JPG)
 
 ## (10/21/20)
 ### Circuit
