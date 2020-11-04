@@ -1,5 +1,6 @@
 ## (11/4/2020)
 Ran a couple more tests using MATLAB algorithm:
+Also tried SSE - same results
 [Results](https://docs.google.com/document/d/1Qtcx2WYxOwsclO8eD2quJbcgOv6aXVhfMKknV-lF6Qs/edit)
 
 ## (10/28/2020)
