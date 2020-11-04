@@ -1,7 +1,7 @@
 ## (11/4/2020)
 Ran a couple more tests using MATLAB algorithm.  Also tried SSE - same results.  
 [Results](https://docs.google.com/document/d/1Qtcx2WYxOwsclO8eD2quJbcgOv6aXVhfMKknV-lF6Qs/edit)\
-[Presentation Rough Draft/Outline](https://drive.google.com/drive/folders/1r5eaiKDqxp0UcX3lMIAcMmEuEn5F8zuj)
+[Presentation Rough Draft/Outline](https://docs.google.com/presentation/d/1qUEbyin1SvFQ9RTzxbSp0MGsnswlI-br/edit#slide=id.p1)
 
 ## (10/28/2020)
 ### ADC
